@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Elijah's FLIX — Watch free movies and TV shows online in HD. No signup required.">
-<title>Elijah's FLIX — Watch Free Movies & TV Shows</title>
+<meta name="description" content="Elijah's FLIX — A cinematic streaming hub for movies and TV shows in HD.">
+<title>Elijah's FLIX — Stream Movies & TV Shows</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -455,6 +455,97 @@ footer{padding:28px 5%;border-top:1px solid var(--border);margin-top:20px;displa
   #sub-overlay-text{font-size:.92rem;}
 }
 
+/* ── NETFLIX-INSPIRED STREAMING POLISH ── */
+:root{
+  --netflix-red:#e50914;
+  --netflix-red2:#f6121d;
+  --ink:#050505;
+  --panel:rgba(20,20,20,.78);
+}
+body{
+  background:
+    radial-gradient(circle at 82% 8%,rgba(229,9,20,.18),transparent 28%),
+    linear-gradient(180deg,#050505 0%,#0a0a0a 48%,#141414 100%);
+}
+nav{
+  height:72px;
+  background:linear-gradient(180deg,rgba(0,0,0,.96),rgba(0,0,0,.72) 72%,transparent);
+  border-bottom:0;
+  box-shadow:none;
+}
+.nav-brand{gap:14px;}
+.nav-logo-img{width:42px;height:42px;border-radius:8px;border-color:rgba(229,9,20,.55);box-shadow:0 0 22px rgba(229,9,20,.42);}
+.nav-logo{
+  color:var(--netflix-red);
+  background:none;-webkit-text-fill-color:var(--netflix-red);
+  filter:drop-shadow(0 0 18px rgba(229,9,20,.35));
+  font-size:2.05rem;letter-spacing:2px;
+}
+.nav-links{margin-right:auto;margin-left:26px;gap:1.35rem;}
+.nav-links a{font-size:.82rem;color:#d6d6d6;}
+.nav-links a::after{background:var(--netflix-red);height:1px;}
+#search-input{border-radius:4px;background:rgba(0,0,0,.42);border-color:rgba(255,255,255,.28);}
+#search-input:focus{border-color:#fff;background:rgba(0,0,0,.72);box-shadow:none;}
+.theme-toggle{border-radius:4px;background:rgba(255,255,255,.08);}
+.hero{height:92vh;min-height:640px;padding-bottom:88px;align-items:flex-end;}
+.hero::after{content:'';position:absolute;left:0;right:0;bottom:-1px;height:34%;background:linear-gradient(to top,#141414 0%,rgba(20,20,20,.86) 30%,transparent 100%);pointer-events:none;}
+.hero-bg{filter:saturate(1.08) contrast(1.05);transform:scale(1.02);}
+.hero-overlay{
+  background:
+    linear-gradient(to right,rgba(0,0,0,.94) 0%,rgba(0,0,0,.72) 34%,rgba(0,0,0,.18) 68%,rgba(0,0,0,.52) 100%),
+    linear-gradient(to top,#141414 0%,rgba(20,20,20,.28) 44%,rgba(0,0,0,.18) 100%);
+}
+.hero-vignette{background:radial-gradient(circle at 78% 40%,rgba(229,9,20,.2),transparent 34%);}
+.hero-content{max-width:660px;}
+.hero-badge{background:rgba(229,9,20,.92);border-radius:2px;box-shadow:0 10px 30px rgba(229,9,20,.28);}
+.hero-title{font-size:clamp(3.4rem,7.6vw,7.4rem);letter-spacing:1px;text-transform:uppercase;}
+.hero-rating{color:#46d369;}
+.hero-tag{border-radius:3px;background:rgba(255,255,255,.14);color:#f3f3f3;}
+.hero-desc{max-width:620px;color:#e5e5e5;font-size:1.04rem;line-height:1.58;}
+.btn-play{background:#fff;color:#000;border-radius:4px;font-size:1.02rem;padding:14px 32px;}
+.btn-play:hover{background:#d7d7d7;color:#000;transform:none;box-shadow:none;}
+.btn-info{background:rgba(109,109,110,.72);border:0;border-radius:4px;color:#fff;font-size:1.02rem;padding:14px 28px;}
+.btn-info:hover{background:rgba(109,109,110,.48);}
+.hero-layout{position:relative;z-index:2;display:flex;align-items:flex-end;justify-content:space-between;gap:40px;width:100%;}
+.hero-content{position:relative;z-index:auto;}
+.hero-side{width:min(360px,32vw);padding:18px;border-radius:10px;background:linear-gradient(180deg,rgba(20,20,20,.72),rgba(20,20,20,.38));border:1px solid rgba(255,255,255,.1);backdrop-filter:blur(14px);box-shadow:0 24px 80px rgba(0,0,0,.5);}
+.hero-side-title{font-size:.74rem;color:#b3b3b3;font-weight:700;letter-spacing:1.7px;text-transform:uppercase;margin-bottom:12px;}
+.hero-preview-list{display:flex;flex-direction:column;gap:10px;}
+.hero-preview{display:grid;grid-template-columns:72px 1fr;gap:10px;align-items:center;padding:8px;border-radius:8px;background:rgba(255,255,255,.055);border:1px solid transparent;color:#fff;text-align:left;cursor:pointer;transition:background .2s,border-color .2s,transform .2s;font-family:'DM Sans',sans-serif;}
+.hero-preview:hover,.hero-preview.active{background:rgba(229,9,20,.16);border-color:rgba(229,9,20,.45);transform:translateX(-4px);}
+.hero-preview img{width:72px;aspect-ratio:16/9;object-fit:cover;border-radius:5px;background:#222;}
+.hero-preview-title{display:block;font-size:.82rem;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+.hero-preview-meta{display:block;margin-top:4px;color:#b3b3b3;font-size:.72rem;}
+.genres-bar{position:relative;z-index:4;margin-top:-42px;padding-top:0;padding-bottom:18px;background:linear-gradient(to bottom,transparent,#141414 55%);}
+.genre-chip{border-radius:3px;background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.08);color:#e5e5e5;}
+.genre-chip:hover,.genre-chip.active{background:var(--netflix-red);}
+.section{padding-top:24px;background:#141414;}
+.section-title{font-family:'DM Sans',sans-serif;font-size:1.28rem;font-weight:700;letter-spacing:.1px;text-transform:none;}
+.section-title span{background:none;-webkit-text-fill-color:inherit;color:inherit;}
+.see-all{border:0;border-radius:0;padding:0;color:#54b9c5;font-weight:700;opacity:0;transform:translateX(-8px);transition:opacity .2s,transform .2s,color .2s;}
+.section:hover .see-all{opacity:1;transform:translateX(0);}
+.scroll-row{gap:8px;overflow-y:visible;padding:8px 0 34px;}
+.movie-card{flex-basis:172px;}
+.movie-card:hover{transform:scale(1.13);}
+.card-poster{border-radius:4px;border:0;box-shadow:0 6px 22px rgba(0,0,0,.6);background:#222;}
+.card-overlay{border-radius:4px;background:linear-gradient(to top,rgba(0,0,0,.92),rgba(0,0,0,.15) 62%,transparent);}
+.card-play-btn{background:#fff;color:#111;box-shadow:0 6px 20px rgba(0,0,0,.45);}
+.card-hd{border:0;color:#fff;background:rgba(229,9,20,.92);border-radius:2px;}
+.card-type-badge{background:rgba(0,0,0,.72);border:1px solid rgba(255,255,255,.35);border-radius:2px;}
+.card-info{opacity:.95;}
+.card-title{font-weight:700;color:#f5f5f5;}
+.card-rating{color:#46d369;}
+.top10-card{flex:0 0 245px;display:flex;align-items:flex-end;gap:0;cursor:pointer;transition:transform .25s;position:relative;}
+.top10-card:hover{transform:scale(1.08);z-index:3;}
+.top10-rank{font-family:'Bebas Neue',sans-serif;font-size:9.6rem;line-height:.78;color:#050505;-webkit-text-stroke:3px #6d6d6d;text-shadow:0 8px 30px rgba(0,0,0,.65);min-width:98px;text-align:right;margin-right:-10px;}
+.top10-card .movie-card{flex:0 0 150px;}
+.top10-card .movie-card:hover{transform:none;}
+.billboard-strip{display:flex;gap:12px;align-items:center;color:#cfcfcf;font-size:.86rem;margin-top:18px;flex-wrap:wrap;}
+.billboard-pill{background:rgba(255,255,255,.14);padding:6px 10px;border-radius:3px;font-weight:700;}
+.movie-grid{background:#141414;}
+footer{background:#141414;border-top:1px solid rgba(255,255,255,.08);}
+@media(max-width:980px){.hero-layout{display:block}.hero-side{display:none}.hero{min-height:560px}.genres-bar{margin-top:-26px}.movie-card{flex-basis:142px}.top10-card{flex-basis:205px}.top10-rank{font-size:7.8rem;min-width:78px}.top10-card .movie-card{flex-basis:130px}}
+
 /* ── DAY / NIGHT MODE ── */
 body.light-mode {
   --bg:      #f4f4f9;
@@ -677,15 +768,22 @@ body.light-mode .theme-toggle:hover { background: rgba(0,0,0,0.1); }
     <div class="hero-bg" id="hero-bg"></div>
     <div class="hero-overlay"></div>
     <div class="hero-vignette"></div>
-    <div class="hero-content">
-      <span class="hero-badge" id="hero-badge">🎬 FEATURED FILM</span>
-      <h1 class="hero-title" id="hero-title">Loading…</h1>
-      <div class="hero-meta" id="hero-meta"></div>
-      <p class="hero-desc" id="hero-desc"></p>
-      <div class="hero-buttons">
-        <button class="btn-play" id="hero-play">▶ &nbsp;Watch Now</button>
-        <button class="btn-info" id="hero-info">ℹ &nbsp;More Info</button>
+    <div class="hero-layout">
+      <div class="hero-content">
+        <span class="hero-badge" id="hero-badge">🎬 FEATURED FILM</span>
+        <h1 class="hero-title" id="hero-title">Loading…</h1>
+        <div class="hero-meta" id="hero-meta"></div>
+        <p class="hero-desc" id="hero-desc"></p>
+        <div class="hero-buttons">
+          <button class="btn-play" id="hero-play">▶ &nbsp;Play</button>
+          <button class="btn-info" id="hero-info">ℹ &nbsp;More Info</button>
+        </div>
+        <div class="billboard-strip" id="billboard-strip"></div>
       </div>
+      <aside class="hero-side" aria-label="Featured previews">
+        <div class="hero-side-title">Tonight's spotlight</div>
+        <div class="hero-preview-list" id="hero-preview-list"></div>
+      </aside>
     </div>
   </div>
 
@@ -698,6 +796,13 @@ body.light-mode .theme-toggle:hover { background: rgba(0,0,0,0.1); }
       <span class="see-all" onclick="clearContinueWatching()">CLEAR ×</span>
     </div>
     <div class="scroll-row" id="continue-row"></div>
+  </section>
+
+  <section class="section" id="top10-section" style="padding-top:0">
+    <div class="section-header">
+      <h2 class="section-title">Top 10 Movies Today</h2>
+    </div>
+    <div class="scroll-row" id="top10-row"></div>
   </section>
 
   <section class="section">
@@ -884,6 +989,57 @@ function renderRow(id, items) {
   el.innerHTML = '';
   items.slice(0,24).forEach(i => el.appendChild(makeCard(i)));
 }
+function renderTop10(id, items) {
+  const el = document.getElementById(id);
+  if (!el) return;
+  el.innerHTML = '';
+  items.slice(0,10).forEach((item, idx) => {
+    const wrap = document.createElement('div');
+    wrap.className = 'top10-card';
+    const rank = document.createElement('div');
+    rank.className = 'top10-rank';
+    rank.textContent = idx + 1;
+    wrap.appendChild(rank);
+    wrap.appendChild(makeCard(item));
+    el.appendChild(wrap);
+  });
+}
+function renderHeroPreviews(items) {
+  const list = document.getElementById('hero-preview-list');
+  if (!list) return;
+  list.innerHTML = '';
+  items.slice(0,4).forEach((item, idx) => {
+    const title = item.title || item.name || 'Featured title';
+    const year = (item.release_date || item.first_air_date || '').slice(0,4) || 'New';
+    const score = item.vote_average ? `${item.vote_average.toFixed(1)} match` : 'Popular now';
+    const bg = item.backdrop_path ? `${IMG}w300${item.backdrop_path}` : (item.poster_path ? `${IMG}w300${item.poster_path}` : '');
+    const preview = document.createElement('button');
+    preview.type = 'button';
+    preview.className = `hero-preview${idx === heroIdx ? ' active' : ''}`;
+    preview.dataset.heroId = String(item.id);
+    preview.innerHTML = `
+      ${bg ? `<img src="${bg}" alt="${escHtml(title)} preview" loading="lazy">` : '<div></div>'}
+      <span>
+        <span class="hero-preview-title">${escHtml(title)}</span>
+        <span class="hero-preview-meta">${escHtml(score)} · ${escHtml(year)}</span>
+      </span>`;
+    preview.onclick = () => {
+      heroIdx = idx;
+      showHero(item);
+      clearInterval(heroInterval);
+      heroInterval = setInterval(() => {
+        heroIdx = (heroIdx + 1) % heroItems.length;
+        showHero(heroItems[heroIdx]);
+      }, 8000);
+    };
+    list.appendChild(preview);
+  });
+}
+function setActiveHeroPreview(item) {
+  document.querySelectorAll('.hero-preview').forEach(preview => {
+    preview.classList.toggle('active', preview.dataset.heroId === String(item.id));
+  });
+}
 function renderGrid(id, items) {
   const el = document.getElementById(id);
   if (!el) return;
@@ -903,16 +1059,25 @@ function showHero(item) {
   document.getElementById('hero-title').textContent = title;
   document.getElementById('hero-badge').textContent = type==='tv' ? '📺 TV SERIES' : '🎬 FEATURED FILM';
   document.getElementById('hero-meta').innerHTML = `
-    <span class="hero-rating">★ ${score}</span>
+    <span class="hero-rating">${score !== '—' ? `${Math.round(Number(score) * 10)}% Match` : 'Popular'}</span>
     <span class="hero-tag">${year}</span>
+    <span class="hero-tag">HD</span>
     ${item.original_language?`<span class="hero-tag">${item.original_language.toUpperCase()}</span>`:''}
   `;
   document.getElementById('hero-desc').textContent = item.overview || '';
+  const billboard = document.getElementById('billboard-strip');
+  if (billboard) {
+    billboard.innerHTML = `
+      <span class="billboard-pill">#${(heroIdx % 10) + 1} in Elijah's FLIX today</span>
+      <span>New episodes, cinematic previews, and instant playback.</span>`;
+  }
+  setActiveHeroPreview(item);
   document.getElementById('hero-play').onclick = () => openModal(item, type);
   document.getElementById('hero-info').onclick = () => openModal(item, type);
 }
 function startHeroRotation(items) {
   heroItems = items; heroIdx = 0;
+  renderHeroPreviews(heroItems);
   showHero(heroItems[0]);
   clearInterval(heroInterval);
   heroInterval = setInterval(() => {
@@ -1323,6 +1488,7 @@ document.getElementById('search-input').addEventListener('input', e=>{
 async function init() {
   // skeleton placeholders
   document.getElementById('trending-movies').innerHTML = skeletonRowHTML(10);
+  document.getElementById('top10-row').innerHTML = skeletonRowHTML(10);
   try {
     const [trend, trendTV, topR, upcoming, popular] = await Promise.all([
       api('/trending/movie/week'),
@@ -1340,7 +1506,10 @@ async function init() {
       renderRow('trending-shows', trendTV.results);
       renderGrid('all-shows', trendTV.results);
     }
-    if(topR?.results)    renderRow('top-rated', topR.results);
+    if(topR?.results) {
+      renderTop10('top10-row', topR.results);
+      renderRow('top-rated', topR.results);
+    }
     if(upcoming?.results) renderRow('new-releases', upcoming.results);
   } catch(err) {
     document.getElementById('hero-title').textContent = 'Failed to load';
